@@ -1,6 +1,9 @@
 # Mazharul Islam Bhuiyan
 
-> Senior Odoo Developer at Betopia Group in Dhaka, Bangladesh. 5+ years building custom Odoo ERP (versions 13 to 19) for manufacturing, POS, inventory, distribution, HR, payroll and accounting, plus REST APIs and AI/MCP integration. Software engineer with Python, PostgreSQL, Django, React and Node.js. Also offers IT and ERP consulting, mentoring and technical training, and research and problem solving. Available for remote work worldwide.
+> Senior Odoo Developer and Senior Software Engineer at Betopia Group in Dhaka, Bangladesh. 5+ years as a software engineer building custom Odoo ERP (versions 13 to 19) for manufacturing, POS, inventory, distribution, HR, payroll and accounting, plus Python/PostgreSQL back ends, REST APIs and AI/MCP integration. Also experienced with Django, React and Node.js. Offers IT and ERP consulting, mentoring and technical training. Available for remote work worldwide as an Odoo developer or senior software engineer.
+
+Roles: Senior Odoo Developer · Odoo Developer · Senior Software Engineer · Software Engineer · Odoo Functional Consultant · IT Consultant
+Location: Dhaka, Bangladesh (remote worldwide)
 
 Contact: +880 1822-488810 (phone/WhatsApp) · mazharul77.cse@gmail.com · https://www.linkedin.com/in/mazharul-islam-bhuiyan-06694014a · https://github.com/Mazharul77
 
@@ -10,7 +13,8 @@ Contact: +880 1822-488810 (phone/WhatsApp) · mazharul77.cse@gmail.com · https:
 
 ## Key facts
 
-- Current role: Senior Odoo Developer, Betopia Group (2026 – present)
-- Previous: Software Engineer at Mir Info Systems (2023 – 2026) and Daffodil Computers PLC (2022 – 2023); Junior Software Engineer at Codexpert (2021 – 2022)
+- Current role: Senior Odoo Developer (Senior Software Engineer), Betopia Group (2026 – present)
+- Previous: Software Engineer at Mir Info Systems (2023 – 2026) and Daffodil Computers PLC (2022 – 2023); Junior Software Engineer at Codexpert (2021 – 2022); Full-Stack Developer intern at Goinnovior Technology (2021)
+- Core stack: Odoo 13–19, Python, PostgreSQL, OWL, QWeb, JavaScript, REST APIs, Django, React, Node.js, Linux, Nginx
 - Education: Master's in Computer Science, Jahangirnagar University (CGPA 3.88/4.00); B.Sc. in CSE, Daffodil International University (CGPA 3.97/4.00)
 - Certificates: Professional English Communication (A+, WSDA New Zealand); PHP with Laravel (BASIS); Programming for Everybody, Python (University of Michigan, Coursera)
